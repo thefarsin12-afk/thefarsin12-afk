@@ -34,6 +34,9 @@ I'm a developer focused on building practical web applications and REST APIs. I'
   <img src="https://img.shields.io/badge/Django-111827?style=flat-square&logo=django&logoColor=00A3FF" />
   <img src="https://img.shields.io/badge/Django_REST_Framework-111827?style=flat-square&logo=django&logoColor=00A3FF" />
   <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=00A3FF" />
+  <img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=00A3FF" />
+  <img src="https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=00A3FF" />
+  <img src="https://img.shields.io/badge/Bootstrap-111827?style=flat-square&logo=bootstrap&logoColor=00A3FF" />
 </p>
 
 ## ⚙️ DEVELOPER TOOLS
