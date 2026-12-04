@@ -1,15 +1,15 @@
-<p align="center">
+ <p align="center">
   <img src="banner.png" alt="Muhammed Farsin M Banner" width="100%">
 </p>
 
 # Hi, I'm Farsin 👋
 
-### AI-Integrated Python Django Full Stack Developer Trainee | Django REST Framework | React.js | MySQL
+### AI-Integrated Python Django Full Stack Developer Trainee | Django REST Framework | HTML | CSS | JavaScript | MySQL
 
-I'm a developer focused on building practical web applications and REST APIs. I'm continuously improving my programming skills and exploring backend development.
+I'm a developer focused on building practical web applications and REST APIs. I'm continuously improving my programming skills and exploring both backend and frontend development.
 
-- 🔭 Currently learning Django REST Framework and MySQL
-- 🌱 Improving my Python programming and problem-solving skills
+- 🔭 Currently developing backend skills with Django REST Framework and MySQL
+- 🌱 Learning JavaScript and improving frontend development skills
 - 💻 Building REST APIs with CRUD operations, authentication, filtering, and data aggregation
 - 🤝 Interested in collaborating on meaningful software projects
 - 📫 Email: [thefarsin12@gmail.com](mailto:thefarsin12@gmail.com)
@@ -37,6 +37,8 @@ I'm a developer focused on building practical web applications and REST APIs. I'
   <img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=00A3FF" />
   <img src="https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=00A3FF" />
   <img src="https://img.shields.io/badge/Bootstrap-111827?style=flat-square&logo=bootstrap&logoColor=00A3FF" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=00A3FF" />
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=00A3FF" />
 </p>
 
 ## ⚙️ DEVELOPER TOOLS
@@ -101,8 +103,10 @@ A calorie tracking application for managing meals, monitoring calorie intake, an
 
 - Strengthening Python and Django REST Framework skills
 - Improving SQL queries and database design
+- Learning JavaScript fundamentals and DOM manipulation
+- Practising HTML, CSS, Bootstrap, and Tailwind CSS
 - Practising problem-solving and writing clean code
-- Building reliable backend applications
+- Building reliable backend and frontend applications
 
 ---
 
